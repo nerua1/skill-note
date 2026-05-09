@@ -1,4 +1,5 @@
 ---
+compatible-with: openclaw
 
 > **Why this exists:** Context windows are finite. Important details get lost. This skill provides lightweight session note-taking without the overhead of a full memory system.
 
@@ -7,6 +8,7 @@ description: Save persistent notes that survive conversation compaction
 version: 1.0.0
 author: Rook
 ---
+compatible-with: openclaw
 
 # Note Skill for OpenClaw
 
@@ -206,5 +208,6 @@ Use `/note` command to save important findings that must survive conversation co
 ```
 
 ---
+compatible-with: openclaw
 
 If this saved you time: [☕ PayPal.me/nerudek](https://www.paypal.me/nerudek)
