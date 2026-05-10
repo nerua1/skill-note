@@ -103,4 +103,4 @@ Unlike the OpenClaw version which required `note.sh` and `~/.openclaw/notes.md`,
 
 ---
 
-Built by [nerua1](https://github.com/nerua1). Support: [PayPal.me/nerudek](https://www.paypal.me/nerudek)
+Built by [nerudek](https://github.com/nerudek). Support: [PayPal.me/nerudek](https://www.paypal.me/nerudek)
